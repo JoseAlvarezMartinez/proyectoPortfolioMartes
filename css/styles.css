@@ -28,3 +28,24 @@ header{
     color: #fff;
     border: 1px solid #fff;
 }
+
+
+/* Footer */
+
+footer{
+    background-image: url(../img/footer.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 10rem;
+}
+
+.logoRed{
+    width: 3rem;
+}
+
+.logoBackground{
+    background-color: #fff;
+    height: 4.3rem;
+    width: 4.3rem;
+    border-radius: 50%;
+}
