@@ -1,51 +1,57 @@
-*{
-    font-family: "Poppins", sans-serif;
+* {
+  font-family: "Poppins", sans-serif;
 }
 
 /* Header */
-
-header{
-    background-image: url(../img/headerBackground.jpg);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    background-attachment: fixed;
-    height: 95vh;
+header {
+  background-image: url(../img/headerBackground.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  height: 95vh;
 }
 
-.fondo-oscuro{
-    background-color: rgba(0, 0, 0, 0.509);
-}
-.btn-header{
-    padding: 0.5rem;
-    width: 50%;
-    border: none;
-    border-radius: 0.5rem;
+.fondo-oscuro {
+  background-color: rgba(0, 0, 0, 0.509);
 }
 
-.btn-header:hover{
-    background-color: #000000;
-    color: #fff;
-    border: 1px solid #fff;
+.probando {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
 }
-
+.probando button {
+  padding: 0.5rem;
+  width: 50%;
+  border: none;
+  border-radius: 0.5rem;
+}
+.probando button:hover {
+  background-color: #000000;
+  color: #fff;
+  border: 1px solid #fff;
+}
 
 /* Footer */
-
-footer{
-    background-image: url(../img/footer.jfif);
-    background-repeat: no-repeat;
-    background-size: cover;
-    height: 10rem;
+footer {
+  background-image: url(../img/footer.jfif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 10rem;
 }
 
-.logoRed{
-    width: 3rem;
+.logoRed {
+  width: 3rem;
 }
 
-.logoBackground{
-    background-color: #fff;
-    height: 4.3rem;
-    width: 4.3rem;
-    border-radius: 50%;
+.logoBackground {
+  background-color: #fff;
+  height: 4.3rem;
+  width: 4.3rem;
+  border-radius: 50%;
 }
+
+/*# sourceMappingURL=styles.css.map */
